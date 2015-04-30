@@ -18,5 +18,6 @@ Processor choices
 
 #### Feature ideas
 * 3.3 volt electronics system, approx 12 volt for motors/batteries. 
+* Parachute module: incase of power failure/motor damage/propeller damage.
 * Camera, Regular and maybe even a thermal one in the very far future to help with S&R
 * SD-card style black box! for you know... bread related data logging!

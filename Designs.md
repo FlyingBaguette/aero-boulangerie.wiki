@@ -20,6 +20,7 @@ Processor choices
 
 Electronics
 * 3.3 volt electronics system, approx 12 volt for motors/batteries.
+* 3x Gyros and accelerometers?: Allows a single fail/dodgy sensor on each and can continue to work well.
 * Batteries: 11.1v 2500mah high output batteries. 3 cell.
 * 4x motors: 880kv rated (not killer volts so no idea what the kv stands for). Calculated approx 5.5kg of lift power
 * 4x servos/motors: to rotate main motor angle of attack.

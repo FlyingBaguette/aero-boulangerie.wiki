@@ -16,7 +16,7 @@ Information on the design of the aircraft will be linked here.
 Processor choices
 * Arduino Pro - <https://www.sparkfun.com/products/10914>
 * ARM M4 Development Kit - <http://www.farnell.com/datasheets/1880977.pdf>
-* ARM M4 - <http://www.farnell.com/datasheets/1869644.pdf](http://www.farnell.com/datasheets/1869644.pdf>
+* ARM M4 - <http://www.farnell.com/datasheets/1869644.pdf>
 
 Electronics
 * 3.3 volt electronics system, approx 12 volt for motors/batteries.

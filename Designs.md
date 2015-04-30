@@ -15,3 +15,6 @@ Processor choices
 * Arduino Pro - [https://www.sparkfun.com/products/10914](https://www.sparkfun.com/products/10914)
 * ARM M4 Development Kit - [http://www.farnell.com/datasheets/1880977.pdf](http://www.farnell.com/datasheets/1880977.pdf)
 * ARM M4 - [http://www.farnell.com/datasheets/1869644.pdf](http://www.farnell.com/datasheets/1869644.pdf)
+
+#### Feature ideas
+* SD-card style black box! for you know... bread related data logging!

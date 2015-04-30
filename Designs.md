@@ -9,9 +9,8 @@ Information on the design of the aircraft will be linked here.
 ### Hardware Design Documents
 
 
-## Ideas Phase
+#### Ideas Phase
+Processor choices
 Arduino Pro - [https://www.sparkfun.com/products/10914](https://www.sparkfun.com/products/10914)
-
 ARM M4 Development Kit - [http://www.farnell.com/datasheets/1880977.pdf](http://www.farnell.com/datasheets/1880977.pdf)
-
 ARM M4 - [http://www.farnell.com/datasheets/1869644.pdf](http://www.farnell.com/datasheets/1869644.pdf)

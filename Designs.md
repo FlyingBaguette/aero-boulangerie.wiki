@@ -14,9 +14,9 @@ Information on the design of the aircraft will be linked here.
 #### Tech Ideas
 
 Processor choices
-* Arduino Pro - [https://www.sparkfun.com/products/10914](https://www.sparkfun.com/products/10914)
-* ARM M4 Development Kit - [http://www.farnell.com/datasheets/1880977.pdf](http://www.farnell.com/datasheets/1880977.pdf)
-* ARM M4 - [http://www.farnell.com/datasheets/1869644.pdf](http://www.farnell.com/datasheets/1869644.pdf)
+* Arduino Pro - <https://www.sparkfun.com/products/10914>
+* ARM M4 Development Kit - <http://www.farnell.com/datasheets/1880977.pdf>
+* ARM M4 - <http://www.farnell.com/datasheets/1869644.pdf](http://www.farnell.com/datasheets/1869644.pdf>
 
 Electronics
 * 3.3 volt electronics system, approx 12 volt for motors/batteries.
@@ -29,6 +29,7 @@ Mechanical
 * Body shape: capital I/H shape as discussed.
 * Wings: 4 of them! (not made of bread)
 * 4x Propellers: 1 foot 2 blade
+* [Tiltwing sketch](http://i.imgur.com/VGyTaRm.png?1)
 
 #### Feature ideas
 * Parachute module: incase of power failure/motor damage/propeller damage.

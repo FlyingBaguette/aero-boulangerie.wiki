@@ -17,4 +17,5 @@ Processor choices
 * ARM M4 - [http://www.farnell.com/datasheets/1869644.pdf](http://www.farnell.com/datasheets/1869644.pdf)
 
 #### Feature ideas
+* Camera, Regular and maybe even a thermal one in the very far future to help with S&R
 * SD-card style black box! for you know... bread related data logging!

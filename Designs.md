@@ -19,13 +19,15 @@ Processor choices
 * ARM M4 - <http://www.farnell.com/datasheets/1869644.pdf>
 
 Software
-* Sensors connected on I2C
+* Sensors connected on I2C, need to get some idea on speed vs data required vs amount of I2C devices.
 * Motor control on PWM pins
-* RTOS vs Super-loop
+* RTOS vs Super-loop, i'd imagine the former would be better but could do a half house and use timer based interrupts during a Super-loop.
 
 Electronics
 * 3.3 volt electronics system, approx 12 volt for motors/batteries.
 * 3x Gyros and accelerometers?: Allows a single fail/dodgy sensor on each and can continue to work well. Could be used to reduce noise too.
+* LED: To have normal aircraft style navigation lights (e.g. green and red ones). Also helps with which way is pointing forward!
+* GPS and electronic compass for flight planning.
 * Batteries: 11.1v 2500mah high output batteries. 3 cell.
 * 4x motors: 880kv rated (not killer volts so no idea what the kv stands for). Calculated approx 5.5kg of lift power
 * 4x servos/motors: to rotate main motor angle of attack.
@@ -34,9 +36,10 @@ Mechanical
 * Body shape: capital I/H shape as discussed.
 * Wings: 4 of them! (not made of bread)
 * 4x Propellers: 1 foot 2 blade
-* [Tiltwing sketch](http://i.imgur.com/VGyTaRm.png?1)
+* [Tiltwing sketch](http://i.imgur.com/VGyTaRm.png?1) Had thought about this in the past but was not sure how the aero would react with both the motor and wing moving.
 
 #### Feature ideas
 * Parachute module: incase of power failure/motor damage/propeller damage.
 * Camera, Regular and maybe even a thermal one in the very far future to help with S&R
+* 3G/4G module for remote coms? 2.4GHZ for local coms? other options e.g. wifi for quick upload of flight data and local coms etc? 
 * SD-card style ~~black~~bread box! for you know... bread related data logging!

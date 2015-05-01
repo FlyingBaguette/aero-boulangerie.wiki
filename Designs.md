@@ -18,6 +18,11 @@ Processor choices
 * ARM M4 Development Kit - <http://www.farnell.com/datasheets/1880977.pdf>
 * ARM M4 - <http://www.farnell.com/datasheets/1869644.pdf>
 
+Software
+* Sensors connected on I2C
+* Motor control on PWM pins
+* RTOS vs Super-loop
+
 Electronics
 * 3.3 volt electronics system, approx 12 volt for motors/batteries.
 * 3x Gyros and accelerometers?: Allows a single fail/dodgy sensor on each and can continue to work well.

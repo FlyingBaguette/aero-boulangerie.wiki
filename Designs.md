@@ -12,11 +12,18 @@ Information on the design of the aircraft will be linked here.
 ### Ideas Phase
 
 #### Tech Ideas
+This section is a rough collection of options we have for the design of the AB, along with comments on the pros and cons of this.
 
 Processor choices
 * Arduino Pro - <https://www.sparkfun.com/products/10914>
+  * Current draw based on this [article](http://codehackcreate.com/archives/166) could be in the region of 10mA when in use and without power saving techniques
+  * Sleeping current draw 200uA
 * ARM M4 Development Kit - <http://www.farnell.com/datasheets/1880977.pdf>
+
 * ARM M4 - <http://www.farnell.com/datasheets/1869644.pdf>
+  * Price £
+  * Current draw in the datasheet quotes 10uA/MHz, running at the max 100MHz would be 10mA without considering power saving techniques available.
+  *  Sleeping current draw 12uA - 42uA, depending on what level of shutdown configured.
 
 Software
 * Sensors connected on I2C, need to get some idea on speed vs data required vs amount of I2C devices.
@@ -29,7 +36,7 @@ Electronics
 * LED: To have normal aircraft style navigation lights (e.g. green and red ones). Also helps with which way is pointing forward!
 * GPS and electronic compass for flight planning.
 * Batteries: 11.1v 2500mah high output batteries. 3 cell.
-* 4x motors: 880kv rated (not killer volts so no idea what the kv stands for). Calculated approx 5.5kg of lift power
+* 4x motors: 880kv rated (not Kilovolts so no idea what the kv stands for). Calculated approx 5.5kg of lift power
 * 4x servos/motors: to rotate main motor angle of attack.
 
 Mechanical

@@ -16,12 +16,13 @@ This section is a rough collection of options we have for the design of the AB, 
 
 Processor choices
 * Arduino Pro - <https://www.sparkfun.com/products/10914>
+  * Price ~£15  
   * Current draw based on this [article](http://codehackcreate.com/archives/166) could be in the region of 10mA when in use and without power saving techniques
   * Sleeping current draw 200uA
 * ARM M4 Development Kit - <http://www.farnell.com/datasheets/1880977.pdf>
 
 * ARM M4 - <http://www.farnell.com/datasheets/1869644.pdf>
-  * Price £
+  * Price ~£7
   * Current draw in the datasheet quotes 10uA/MHz, running at the max 100MHz would be 10mA without considering power saving techniques available.
   *  Sleeping current draw 12uA - 42uA, depending on what level of shutdown configured.
 

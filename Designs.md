@@ -36,7 +36,8 @@ Electronics
 * 3.3 volt electronics system, approx 12 volt for motors/batteries.
 * 3x Gyros and accelerometers?: Allows a single fail/dodgy sensor on each and can continue to work well. Could be used to reduce noise too.
   *  STMicroelectronics LSM9DS0 Accelerometer, Gyroscope & Magnetometer, 3-axis, 0 → 400 kHz I2C, SPI - http://uk.rs-online.com/web/p/accelerometer-ics/8399480/
-
+* Radio communications
+  *  ZULU-868 <http://cpc.farnell.com/rf-solutions/zulu-868/rf-transceiver-module-868mhz-2km/dp/RF00391>
 * LED: To have normal aircraft style navigation lights (e.g. green and red ones). Also helps with which way is pointing forward!
 * GPS and electronic compass for flight planning.
 * Batteries: 11.1v 2500mah high output batteries. 3 cell.

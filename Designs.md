@@ -25,6 +25,7 @@ Processor choices
   * Price ~£7
   * Current draw in the datasheet quotes 10uA/MHz, running at the max 100MHz would be 10mA without considering power saving techniques available.
   *  Sleeping current draw 12uA - 42uA, depending on what level of shutdown configured.
+  *  Datasheet - <http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/DM00115249.pdf> 
 
 Software
 * Sensors connected on I2C, need to get some idea on speed vs data required vs amount of I2C devices.

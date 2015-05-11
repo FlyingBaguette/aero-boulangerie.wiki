@@ -4,6 +4,8 @@ Information on the design of the aircraft will be linked here.
 ##Documentation
 ### Mechanical Design Documents
 
+
+
 ### Software Design Documents
 
 ### Hardware Design Documents
@@ -42,6 +44,7 @@ Electronics
 * GPS and electronic compass for flight planning.
 * Batteries: 11.1v 2500mah high output batteries. 3 cell.
 * 4x motors: 880kv rated (not Kilovolts so no idea what the kv stands for). Calculated approx 5.5kg of lift power
+  * Control : DSpix ~ 50p,  ESC (eletronic speed contollers) ~ £20 - 40 depending on spec
 * 4x servos/motors: to rotate main motor angle of attack.
 
 Mechanical

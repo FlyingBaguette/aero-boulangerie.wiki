@@ -21,7 +21,7 @@ Processor choices
   * Price ~£15  
   * Current draw based on this [article](http://codehackcreate.com/archives/166) could be in the region of 10mA when in use and without power saving techniques
   * Sleeping current draw 200uA
-* ARM M4 Development Kit - <http://www.farnell.com/datasheets/1880977.pdf>
+* ARM M4 Development Kit - <http://www.farnell.com/datasheets/1880977.pdf> <https://youtu.be/g3p6iX_RpEc>
 
 * ARM M4 - <http://www.farnell.com/datasheets/1869644.pdf>
   * Price ~£7

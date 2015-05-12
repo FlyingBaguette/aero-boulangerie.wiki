@@ -52,6 +52,7 @@ Mechanical
 * Wings: 4 of them! (not made of bread)
 * 4x Propellers: 1 foot 2 blade
 * [Tiltwing sketch](http://i.imgur.com/VGyTaRm.png?1) 
+* [Tiltrotor sketch (Chosen design)](http://i.imgur.com/yAlfD3J.png)
  * GF - Had thought about this in the past but was not sure how the aero would react with both the motor and wing moving.
 
 #### Feature ideas

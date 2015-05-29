@@ -17,10 +17,11 @@ Information on the design of the aircraft will be linked here.
 This section is a rough collection of options we have for the design of the AB, along with comments on the pros and cons of this.
 
 Processor choices
-* Arduino Pro - <https://www.sparkfun.com/products/10914>
-  * Price ~£15  
-  * Current draw based on this [article](http://codehackcreate.com/archives/166) could be in the region of 10mA when in use and without power saving techniques
-  * Sleeping current draw 200uA
+* Arduino Zero - <http://www.arduino.cc/en/Main/ArduinoBoardZero>
+  * Price: unknown at present
+  * ARM Core M0+ core
+  * 32 Bit CPU with 48MHz clock speed.
+
 * ARM M4 Development Kit - <http://www.farnell.com/datasheets/1880977.pdf> <https://youtu.be/g3p6iX_RpEc>
  - Very handy doc showing pin layout, dimensions, setup etc. <http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/DM00105823.pdf>
 

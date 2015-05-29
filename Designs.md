@@ -22,6 +22,7 @@ Processor choices
   * Current draw based on this [article](http://codehackcreate.com/archives/166) could be in the region of 10mA when in use and without power saving techniques
   * Sleeping current draw 200uA
 * ARM M4 Development Kit - <http://www.farnell.com/datasheets/1880977.pdf> <https://youtu.be/g3p6iX_RpEc>
+ - Very handy doc showing pin layout, dimensions, setup etc. <http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/DM00105823.pdf>
 
 * ARM M4 - <http://www.farnell.com/datasheets/1869644.pdf>
   * Price ~£7

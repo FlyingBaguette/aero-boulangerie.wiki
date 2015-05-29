@@ -7,9 +7,9 @@ Information on the design of the aircraft will be linked here.
 
 
 ### Software Design Documents
-
+[Software Requirement Spec](https://github.com/FlyingBaguette/aero-boulangerie/blob/master/docs/requirement-specs/Software-requirements-specification.md)
 ### Hardware Design Documents
-
+[Hardware Requirement Spec](https://github.com/FlyingBaguette/aero-boulangerie/blob/master/docs/requirement-specs/Hardware-requirements-specification.md)
 
 ### Ideas Phase
 

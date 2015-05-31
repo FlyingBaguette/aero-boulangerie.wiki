@@ -24,6 +24,7 @@ Processor choices
 
 * ARM M4 Development Kit - <http://www.farnell.com/datasheets/1880977.pdf> <https://youtu.be/g3p6iX_RpEc>
  - Very handy doc showing pin layout, dimensions, setup etc. <http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/DM00105823.pdf>
+ - Tutorial on how to setup Eclipse with this dev kit - <http://www.carminenoviello.com/en/2014/12/28/setting-gcceclipse-toolchain-stm32nucleo-part-1/>
 
 * ARM M4 - <http://www.farnell.com/datasheets/1869644.pdf>
   * Price ~£7

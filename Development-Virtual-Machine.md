@@ -1,14 +1,14 @@
-# Introduction
+## Introduction
 
 The aero-dev is a virtual machine (VM) used for developing software on the AB. It is preconfigured with the necessary packages to help kick start your development.
 
-# Requirements
+## Requirements
 
 - Virtual Box
 - Virtual Box Extension Pack
 
 
-# Included in the Aero-dev VM
+## Included in the Aero-dev VM
 
 - Eclipse C/C# Edition
  - CDT 

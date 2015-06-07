@@ -18,3 +18,8 @@ The aero-dev is a virtual machine (VM) used for developing software on the AB. I
  - Open JDK 
  - Git
  - [GCC ARM Toolchain](https://launchpad.net/~terry.guo/+archive/ubuntu/gcc-arm-embedded) (gcc-arm-none-eabi)
+
+## Credentials
+
+Username: aero
+Password: boulangerie 

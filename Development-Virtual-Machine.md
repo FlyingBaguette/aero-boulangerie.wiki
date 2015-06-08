@@ -31,3 +31,6 @@ Guides used to help configure VM
 http://vedder.se/2012/07/get-started-with-stm32f4-on-ubuntu-linux/
 
 http://www.carminenoviello.com/en/2014/12/28/setting-gcceclipse-toolchain-stm32nucleo-part-1/
+
+https://www.youtube.com/watch?v=HKX12hJApZM
+

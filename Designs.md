@@ -51,6 +51,7 @@ Electronics
   * Control : DSpix ~ 50p,  ESC (eletronic speed contollers) ~ £20 - 40 depending on spec
 * 4x servos/motors: to rotate main motor angle of attack.
   * Example servo I found at work, very powerful but high current consumpsion! <http://www.amazon.co.uk/Neewer%C2%AE-Power-1501MG-17kg-cm-High-Torque/dp/B00EDGYVT8>
+* GPS: Spoke to my collegue at work and this is the best GPS around for under £300 and only costs 30! Google Ultimate GPS Breakout – 66 Chan w/10hz Updates Genuin Adafruits.
 
 Mechanical
 * Body shape: capital I/H shape as discussed.

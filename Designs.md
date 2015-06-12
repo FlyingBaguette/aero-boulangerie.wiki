@@ -50,6 +50,7 @@ Electronics
 * 4x motors: 880kv rated (not Kilovolts so no idea what the kv stands for). Calculated approx 5.5kg of lift power
   * Control : DSpix ~ 50p,  ESC (eletronic speed contollers) ~ £20 - 40 depending on spec
 * 4x servos/motors: to rotate main motor angle of attack.
+  * Example servo I found at work, very powerful but high current consumpsion! <http://www.amazon.co.uk/Neewer%C2%AE-Power-1501MG-17kg-cm-High-Torque/dp/B00EDGYVT8>
 
 Mechanical
 * Body shape: capital I/H shape as discussed.

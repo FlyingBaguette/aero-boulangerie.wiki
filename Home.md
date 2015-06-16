@@ -1,8 +1,23 @@
-Welcome to the aero-boulangerie wiki!
+#Welcome to the aero-boulangerie wiki!
 
-Legal and Safety
+Navigation is on the right.
+
+
+## To do list
+(Put most recent first, mark complete tasks with strikeout and in own commit)
+
+* Create bill of materials
+* Create dev virtual machine
+  * Setup toolchain
+  * Test with blink project
+  * Upload virtual machine image to web 
+* Software requirements specification
+* Hardware requirements specification
+
+
+##Legal and Safety
 
 http://www.caa.co.uk/docs/1995/CAP%201202UAVsafetyrules.pdf
-http://www.caa.co.uk/default.aspx?catid=1995&pageid=11185
 
+http://www.caa.co.uk/default.aspx?catid=1995&pageid=11185
 

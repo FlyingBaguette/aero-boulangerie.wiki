@@ -40,7 +40,8 @@ Software
 Electronics
 * 3.3 volt electronics system, approx 12 volt for motors/batteries.
 * 3x Gyros and accelerometers?: Allows a single fail/dodgy sensor on each and can continue to work well. Could be used to reduce noise too. We should research any blog posts into the performance so we don't "buy cheap buy twice".
-  *  MPU-9150 Breakout board containing gyro + accelerometer + compass http://www.hobbytronics.co.uk/datasheets/PS-MPU-9150A.pdf
+ *  MPU-9250 Breakout board containing gyro + accelerometer + compass (Chosen for V0.1)
+ *  MPU-9150 Breakout board containing gyro + accelerometer + compass http://www.hobbytronics.co.uk/datasheets/PS-MPU-9150A.pdf
   *  MPU-6050 Breakout board, can cost as low as £3! gyro + accelerometer and can be setup to communicate to a compass/magnometer for you! http://playground.arduino.cc/Main/MPU-6050
   *  STMicroelectronics LSM9DS0 Accelerometer, Gyroscope & Magnetometer, 3-axis, 0 → 400 kHz I2C, SPI - http://uk.rs-online.com/web/p/accelerometer-ics/8399480/
 * Radio communications

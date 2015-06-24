@@ -13,7 +13,7 @@ The aero-dev is a virtual machine (VM) used for developing software on the AB. I
 - Eclipse C/C# Edition
  - CDT 
  - GNU ARM Plugins
-- [ST Link](https://github.com/texane/stlink)
+- [QST Link](http://vedder.se/wp-content/uploads/2012/07/qstlink2.zip)
 - Packages
  - Open JDK 
  - Git

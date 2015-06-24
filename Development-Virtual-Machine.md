@@ -69,12 +69,12 @@ Categories=Development;IDE;Java;
 `sudo apt-get update`
 `sudo apt-get install gcc-arm-none-eabi`
 `sudo apt-get install build-essential git flex bison libgmp3-dev libmpfr-dev libncurses5-dev libmpc-dev autoconf texinfo libtool libftdi-dev libusb-1.0-0-dev zlib1g zlib1g-dev python-yaml`  
-`git clone git://openocd.git.sourceforge.net/gitroot/openocd/openocd
-`cd openocd`  
-`./bootstrap`  
+`git clone git://openocd.git.sourceforge.net/gitroot/openocd/openocd`  
+`cd openocd`   
+`./bootstrap`   
 `./configure --enable-maintainer-mode --disable-option-checking --disable-werror --prefix=${PREFIX} --enable-dummy --enable-usb_blaster_libftdi --enable-ep93xx --enable-at91rm9200 --enable-presto_libftdi --enable-usbprog --enable-jlink --enable-vsllink --enable-rlink --enable-stlink --enable-arm-jtag-ew`  
-`make`  
-`sudo make install` 
+`make`   
+`sudo make install`  
 `cd ..`  
 `wget http://vedder.se/wp-content/uploads/2012/07/qstlink2.zip`  
 `UN ZIP and change into folder!`  

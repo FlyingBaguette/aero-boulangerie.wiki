@@ -42,19 +42,21 @@ https://www.youtube.com/watch?v=HKX12hJApZM
 These notes are purely to document the process that was followed to build configure the VM image.
 
 `sudo apt-get update` 
-`sudo apt-get install default-jdk`     
+`sudo apt-get install default-jdk git`     
 `sudo apt-get install xorg-video-abi-15 xserver-xorg-core`    
 `sudo apt-get install virtualbox-guest-dkms virtualbox-guest-utils virtualbox-guest-x11`  
 `cd ~`  
-`sudo wget http://archive.eclipse.org/technology/epp/downloads/release/helios/SR2/eclipse-cpp-helios-SR2-linux-gtk.tar.gz`  
-`sudo tar xvf eclipse-cpp-helios-SR2-linux-gtk.tar.gz`  
-`sudo rm eclipse-cpp-helios-SR2-linux-gtk.tar.gz`  
+`mkdir toolchain`  
+`cd toolchain`  
+`wget http://www.mirrorservice.org/sites/download.eclipse.org/eclipseMirror/technology/epp/downloads/release/mars/R/eclipse-cpp-mars-R-linux-gtk.tar.gz`  
+`sudo tar xvf eclipse-cpp-mars-R-linux-gtk.tar.gz`  
+`sudo rm eclipse-cpp-mars-R-linux-gtk.tar.gz`  
 `sudo nano /usr/share/applications/eclipse-mars.desktop`  
 `
 [Desktop Entry]
 Encoding=UTF-8
-Exec=/home/aero/eclipse/eclipse
-Icon=/home/aero/eclipse/icon.xpm
+Exec=/home/aero/toolchain/eclipse/eclipse
+Icon=/home/aero/toolchain/eclipse/icon.xpm
 Type=Application
 Terminal=false
 Comment=Eclipse Integrated Development Environment
@@ -63,3 +65,20 @@ GenericName=eclipse-4.5
 StartupNotify=false
 Categories=Development;IDE;Java;
 `   
+`sudo add-apt-repository ppa:terry.guo/gcc-arm-embedded`
+`sudo apt-get update`
+`sudo apt-get install gcc-arm-none-eabi`
+`sudo apt-get install build-essential git flex bison libgmp3-dev libmpfr-dev libncurses5-dev libmpc-dev autoconf texinfo libtool libftdi-dev libusb-1.0-0-dev zlib1g zlib1g-dev python-yaml`  
+`git clone git://openocd.git.sourceforge.net/gitroot/openocd/openocd
+`cd openocd`  
+`./bootstrap`  
+`./configure --enable-maintainer-mode --disable-option-checking --disable-werror --prefix=${PREFIX} --enable-dummy --enable-usb_blaster_libftdi --enable-ep93xx --enable-at91rm9200 --enable-presto_libftdi --enable-usbprog --enable-jlink --enable-vsllink --enable-rlink --enable-stlink --enable-arm-jtag-ew`  
+`make`  
+`sudo make install` 
+`cd ..`  
+`wget http://vedder.se/wp-content/uploads/2012/07/qstlink2.zip`  
+`UN ZIP and change into folder!`  
+`qmake-qt4`  
+`make`  
+`sudo make install`  
+`sudo reload udev`  

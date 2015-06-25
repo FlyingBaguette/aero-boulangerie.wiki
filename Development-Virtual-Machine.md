@@ -27,6 +27,24 @@ Password: boulangerie
 ## Mirrors
 [Mirror 1](https://copy.com/qlJGygSdlHhoGncb)
 
+##
+Open terminal
+
+`sudo ./toolchain/st-link/st-util`
+
+Open new tab
+
+cd to project folder where .elf binary is (make sure to rebuild it after code changes!)
+`arm-none-eabi-gdb BINARYNAME.elf`
+
+In the gdb console set the target
+`tar ext :4242`
+
+Load the binary and run
+`load`
+`run`          
+Yes to restart the program from the start
+`y`  
 
 ## References
 
@@ -37,6 +55,9 @@ http://vedder.se/2012/07/get-started-with-stm32f4-on-ubuntu-linux/
 http://www.carminenoviello.com/en/2014/12/28/setting-gcceclipse-toolchain-stm32nucleo-part-1/
 
 https://www.youtube.com/watch?v=HKX12hJApZM
+
+https://github.com/libopencm3/libopencm3-examples
+
 
 ## New VM Image
 These notes are purely to document the process that was followed to build configure the VM image.

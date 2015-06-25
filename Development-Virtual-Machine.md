@@ -27,7 +27,7 @@ Password: boulangerie
 ## Mirrors
 [Mirror 1](https://copy.com/qlJGygSdlHhoGncb)
 
-##
+## Flashing onto the board
 Open terminal
 
 `sudo ./toolchain/st-link/st-util`

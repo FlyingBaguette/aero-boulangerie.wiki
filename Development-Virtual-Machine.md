@@ -25,7 +25,7 @@ Username: aero
 Password: boulangerie 
 
 ## Mirrors
-[Mirror 1](https://copy.com/qlJGygSdlHhoGncb)
+[Mirror 1](https://copy.com/Jc4WdaeA82mQmx9y)
 
 ## Flashing onto the board
 Open terminal

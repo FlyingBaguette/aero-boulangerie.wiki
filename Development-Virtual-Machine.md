@@ -41,7 +41,9 @@ In the gdb console set the target
 `tar ext :4242`
 
 Load the binary and run
-`load`
+
+`load`  
+ 
 `run`          
 Yes to restart the program from the start
 `y`  

@@ -14,16 +14,17 @@ Be integrated as an object/add on instruction to allow the code to be used many 
 
 ## I/O listing for the object/add on instruction.
 ### Inputs
-* iEn: Enable PID control
-* iFeedbackValue: Current reading 
-* iTarget: Desired target
+* iEn: BOOL Enable PID control
+* iFeedbackValue: REAL Current reading 
+* iTarget: REAL Desired target
 
 ### Settings
-* sP: P value
-* sI: I value
-* sD: D value
+* sP: REAL P value
+* sI: REAL I value
+* sD: REAL D value
+* sInvertOutputs: BOOL Outputs need to react opposite to the feedback check this flag
 
 ### Outputs
-*oOutputValue
+* oOutputValue: REAL Output to create the change required to get the feedback to match the target.
 
 [Good PID Example and tutorial](http://brettbeauregard.com/blog/2011/04/improving-the-beginners-pid-introduction/)

@@ -12,10 +12,18 @@ The new version detailed here is to overcome these major flaws with my original 
 * Use Float/Real numbers (now much more possible thanks to the 32 bit CPU and high speed).
 Be integrated as an object/add on instruction to allow the code to be used many times and for different scenarios.
 
-## I/O listing for the obkect/add on instruction.
+## I/O listing for the object/add on instruction.
 ### Inputs
-*
+*iEn: Enable PID control
+*iFeedbackValue: Current reading 
+*iTarget: Desired target
+
+### Settings
+*sP: P value
+*sI: I value
+*sD: D value
+
 ### Outputs
-*
+*oOutputValue
 
 [Good PID Example and tutorial](http://brettbeauregard.com/blog/2011/04/improving-the-beginners-pid-introduction/)

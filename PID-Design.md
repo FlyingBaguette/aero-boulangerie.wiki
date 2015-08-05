@@ -14,14 +14,14 @@ Be integrated as an object/add on instruction to allow the code to be used many 
 
 ## I/O listing for the object/add on instruction.
 ### Inputs
-*iEn: Enable PID control
-*iFeedbackValue: Current reading 
-*iTarget: Desired target
+* iEn: Enable PID control
+* iFeedbackValue: Current reading 
+* iTarget: Desired target
 
 ### Settings
-*sP: P value
-*sI: I value
-*sD: D value
+* sP: P value
+* sI: I value
+* sD: D value
 
 ### Outputs
 *oOutputValue

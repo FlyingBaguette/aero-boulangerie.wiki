@@ -49,7 +49,7 @@ Yes to restart the program from the start
 `y`  
 
 ## Permissions Issue with running stlink-util not as root
-If you try and run st-util and run into the following error:
+If you try and run st-util and run into the following error:   
 `aero@aero-dev:/usr/local/bin/toolchain/stlink$ st-util`   
 `2015-08-06T23:08:16 WARN src/stlink-usb.c: Error -3 (Permission denied) opening ST-Link/V2 device 002:003`   
 

@@ -75,7 +75,7 @@ http://gpio.kaltpost.de/?page_id=148#Installing_the_Binary
 
 https://pixhawk.org/dev/nuttx/building_and_flashing_console
 
-
+http://embeddedprogrammer.blogspot.co.uk/2012/09/stm32f4discovery-development-with-gcc.html
 
 
 ## New VM Image

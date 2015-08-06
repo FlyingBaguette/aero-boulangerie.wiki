@@ -71,6 +71,12 @@ https://www.youtube.com/watch?v=HKX12hJApZM
 
 https://github.com/libopencm3/libopencm3-examples
 
+http://gpio.kaltpost.de/?page_id=148#Installing_the_Binary
+
+https://pixhawk.org/dev/nuttx/building_and_flashing_console
+
+
+
 
 ## New VM Image
 These notes are purely to document the process that was followed to build configure the VM image.

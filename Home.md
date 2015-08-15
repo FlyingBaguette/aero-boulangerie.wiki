@@ -10,7 +10,7 @@ Navigation is on the right.
 * Create dev virtual machine
   * Setup toolchain
   * Test with blink project
-  * Upload virtual machine image to web 
+  ~~* Upload virtual machine image to web~~ 
 * Software requirements specification
 * Hardware requirements specification
 

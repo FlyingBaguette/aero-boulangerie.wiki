@@ -67,6 +67,8 @@ http://vedder.se/2012/07/get-started-with-stm32f4-on-ubuntu-linux/
 
 http://www.carminenoviello.com/en/2014/12/28/setting-gcceclipse-toolchain-stm32nucleo-part-1/
 
+http://www.carminenoviello.com/en/2015/06/22/running-freertos-stm32nucleo-free-gcceclipse-toolchain/
+
 https://www.youtube.com/watch?v=HKX12hJApZM
 
 https://github.com/libopencm3/libopencm3-examples

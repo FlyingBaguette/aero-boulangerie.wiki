@@ -9,7 +9,7 @@ Navigation is on the right.
 * Create bill of materials
 * Create dev virtual machine
   * Setup toolchain
-  * Test with blink project
+  * ~~Test with blink project~~
   * ~~Upload virtual machine image to web~~ 
 * Software requirements specification
 * Hardware requirements specification

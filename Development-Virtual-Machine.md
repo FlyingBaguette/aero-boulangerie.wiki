@@ -49,14 +49,14 @@ Yes to restart the program from the start
 `y`  
 
 ## Permissions Issue with running stlink-util not as root
-If you try and run st-util and run into the following error:   
+If you run into the following error when executing st-link from Eclipse:   
 `aero@aero-dev:/usr/local/bin/toolchain/stlink$ st-util`   
 `2015-08-06T23:08:16 WARN src/stlink-usb.c: Error -3 (Permission denied) opening ST-Link/V2 device 002:003`   
 
 Then chmod 777 the device that the error message relates too (in this case 002 003)
-`aero@aero-dev:/usr/local/bin/toolchain/stlink$ sudo chmod 777 /dev/bus/usb/002/003`   
+`sudo chmod 777 /dev/bus/usb/002/003`   
 
-After that st-util should work without running as root.
+After that st-util should work without running as root. This will only last until the next boot.
 
 
 ## References

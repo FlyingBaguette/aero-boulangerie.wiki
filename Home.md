@@ -5,7 +5,7 @@ Navigation is on the right.
 
 ## To do list
 (Put most recent first, mark complete tasks with strikeout and in own commit)
-
+* Create task to print to serial to test bluetooth serial readers 
 * Create bill of materials
 * Create dev virtual machine
   * Setup toolchain

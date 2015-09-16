@@ -24,3 +24,6 @@ http://www.caa.co.uk/default.aspx?catid=1995&pageid=11185
 ##Handy software
 
 https://github.com/motet/baldr
+
+##Useful E-mails
+Potential 3d art/animator that I know :) christaylor3d@outlook.com

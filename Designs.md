@@ -1,7 +1,7 @@
 # Designs
 Information on the design of the aircraft will be linked here.
 
-##Documentation
+## Documentation
 ### Mechanical Design Documents
 
 

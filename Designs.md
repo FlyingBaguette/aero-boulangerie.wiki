@@ -5,9 +5,9 @@ Information on the design of the aircraft will be linked here.
 ### Mechanical Design Documents
 
 
-
 ### Software Design Documents
 [Software Requirement Spec](https://github.com/FlyingBaguette/aero-boulangerie/blob/master/docs/requirement-specs/Software-requirements-specification.md)
+
 ### Hardware Design Documents
 [Hardware Requirement Spec](https://github.com/FlyingBaguette/aero-boulangerie/blob/master/docs/requirement-specs/hardware-requirement-specs.md)
 
@@ -39,29 +39,27 @@ Software
 
 Electronics
 * 3.3 volt electronics system, approx 12 volt for motors/batteries.
-* 3x Gyros and accelerometers?: Allows a single fail/dodgy sensor on each and can continue to work well. Could be used to reduce noise too. We should research any blog posts into the performance so we don't "buy cheap buy twice".
+* 3x Gyros/Accelerometers: Allows a single fail/dodgy sensor on each and can continue to work well. Could be used to reduce noise too. Early versions will only use one.
  *  MPU-9250 Breakout board containing gyro + accelerometer + compass (Chosen for V0.1 [Datasheet](https://moderndevice.com/wp-content/uploads/2014/09/PS-MPU-9250A-01.pdf))
  *  MPU-9150 Breakout board containing gyro + accelerometer + compass http://www.hobbytronics.co.uk/datasheets/PS-MPU-9150A.pdf
-  *  MPU-6050 Breakout board, can cost as low as £3! gyro + accelerometer and can be setup to communicate to a compass/magnometer for you! http://playground.arduino.cc/Main/MPU-6050
   *  STMicroelectronics LSM9DS0 Accelerometer, Gyroscope & Magnetometer, 3-axis, 0 → 400 kHz I2C, SPI - http://uk.rs-online.com/web/p/accelerometer-ics/8399480/
 * Radio communications
   *  ZULU-868 <http://cpc.farnell.com/rf-solutions/zulu-868/rf-transceiver-module-868mhz-2km/dp/RF00391>
 * LED: To have normal aircraft style navigation lights (e.g. green and red ones). Also helps with which way is pointing forward!
 * GPS and electronic compass for flight planning.
-* Batteries: 11.1v 2500mah high output batteries. 3 cell.
-* 4x motors: 880kv rated (not Kilovolts so no idea what the kv stands for). Calculated approx 5.5kg of lift power
-  * Control : DSpix ~ 50p,  ESC (eletronic speed contollers) ~ £20 - 40 depending on spec
+* Batteries: 11.1v 2500mah high output batteries initially. 3 cell.
+* 4x motors: 1000kv rated or lower. Calculated approx 5.5kg of lift power on 880kv.
+  * Control : PWM to ESC (electronic speed controllers) ~ £20 - 40 depending on spec
 * 4x servos/motors: to rotate main motor angle of attack.
-  * Example servo I found at work, very powerful but high current consumpsion! <http://www.amazon.co.uk/Neewer%C2%AE-Power-1501MG-17kg-cm-High-Torque/dp/B00EDGYVT8>
-* GPS: Spoke to my collegue at work and this is the best GPS around for under £300 and only costs 30! Google Ultimate GPS Breakout – 66 Chan w/10hz Updates Genuin Adafruits.
+  * Servo to be sourced, wing will be fixed and not rotate with motor. 
+* GPS: Google Ultimate GPS Breakout – 66 Chan w/10hz Updates (Approx £30).
 
 Mechanical
 * Body shape: capital I/H shape as discussed.
 * Wings: 4 of them! (not made of bread)
-* 4x Propellers: 1 foot 2 blade
+* 4x Propellers: Sized to motors and lift requirements
 * Tiltrotor sketch (Chosen design)![alt text](http://i.imgur.com/yAlfD3J.png "Tiltrotor")
 * Tiltwing sketch: ![alt text](http://i.imgur.com/VGyTaRm.png?1 "Tiltwing") 
-* GF - Had thought about this in the past but was not sure how the aero would react with both the motor and wing moving.
 
 #### Feature ideas
 * Parachute module: incase of power failure/motor damage/propeller damage.

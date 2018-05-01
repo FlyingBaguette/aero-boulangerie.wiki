@@ -6,10 +6,12 @@ Information on the design of the aircraft will be linked here.
 
 ### Mechanical Design Documents
 [Mechanical design](https://github.com/FlyingBaguette/aero-boulangerie/blob/master/docs/requirement-specs/Software-requirements-specification.md)
+
 [Mechanical design Dough Edition](https://github.com/FlyingBaguette/aero-boulangerie/blob/master/docs/requirement-specs/hw-req-spec-dough-edition.md)
 
 ### Software Design Documents
 [Software Requirement Spec](https://github.com/FlyingBaguette/aero-boulangerie/blob/master/docs/requirement-specs/Software-requirements-specification.md)
+
 [Software Requirement Spec Dough Edition](https://github.com/FlyingBaguette/aero-boulangerie/blob/master/docs/requirement-specs/sw-req-spec-dough-edition.md)
 
 ### Hardware Design Documents

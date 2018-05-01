@@ -2,11 +2,15 @@
 Information on the design of the aircraft will be linked here.
 
 ## Documentation
+"Dough Edition" is a stripped back focused version of what AB will eventually be. It has been added to simplify the process and allow focus on getting the main functionality of the product working.
+
 ### Mechanical Design Documents
 [Mechanical design](https://github.com/FlyingBaguette/aero-boulangerie/blob/master/docs/requirement-specs/Software-requirements-specification.md)
+[Mechanical design Dough Edition](https://github.com/FlyingBaguette/aero-boulangerie/blob/master/docs/requirement-specs/hw-req-spec-dough-edition.md)
 
 ### Software Design Documents
 [Software Requirement Spec](https://github.com/FlyingBaguette/aero-boulangerie/blob/master/docs/requirement-specs/Software-requirements-specification.md)
+[Software Requirement Spec Dough Edition](https://github.com/FlyingBaguette/aero-boulangerie/blob/master/docs/requirement-specs/sw-req-spec-dough-edition.md)
 
 ### Hardware Design Documents
 [Hardware Requirement Spec](https://github.com/FlyingBaguette/aero-boulangerie/blob/master/docs/requirement-specs/hardware-requirement-specs.md)

@@ -46,8 +46,8 @@ Software
 Electronics
 * 3.3 volt electronics system, approx 12 volt for motors/batteries.
 * 3x Gyros/Accelerometers: Allows a single fail/dodgy sensor on each and can continue to work well. Could be used to reduce noise too. Early versions will only use one.
- *  MPU-9250 Breakout board containing gyro + accelerometer + compass (Chosen for V0.1 [Datasheet](https://moderndevice.com/wp-content/uploads/2014/09/PS-MPU-9250A-01.pdf))
- *  MPU-9150 Breakout board containing gyro + accelerometer + compass http://www.hobbytronics.co.uk/datasheets/PS-MPU-9150A.pdf
+ *  MPU-9250 Breakout board containing gyro + accelerometer + compass [Datasheet](https://moderndevice.com/wp-content/uploads/2014/09/PS-MPU-9250A-01.pdf) and [Mapping Table](http://www.invensense.com/wp-content/uploads/2017/11/RM-MPU-9250A-00-v1.6.pdf)
+
   *  STMicroelectronics LSM9DS0 Accelerometer, Gyroscope & Magnetometer, 3-axis, 0 → 400 kHz I2C, SPI - http://uk.rs-online.com/web/p/accelerometer-ics/8399480/
 * Radio communications
   *  ZULU-868 <http://cpc.farnell.com/rf-solutions/zulu-868/rf-transceiver-module-868mhz-2km/dp/RF00391>

@@ -59,8 +59,8 @@ Mechanical
 * Body shape: capital I/H shape as discussed.
 * Wings: 4 of them! (not made of bread)
 * 4x Propellers: Sized to motors and lift requirements
-* Tiltrotor sketch: ![alt text](http://i.imgur.com/yAlfD3J.png "Tiltrotor")
-* Tiltwing sketch: (Chosen design) ![alt text](http://i.imgur.com/VGyTaRm.png?1 "Tiltwing") 
+* Tiltrotor sketch: (Chosen design) ![alt text](http://i.imgur.com/yAlfD3J.png "Tiltrotor")
+* Tiltwing sketch: ![alt text](http://i.imgur.com/VGyTaRm.png?1 "Tiltwing") 
 
 #### Feature ideas
 * Parachute module: incase of power failure/motor damage/propeller damage.
